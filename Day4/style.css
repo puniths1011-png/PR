@@ -1,0 +1,286 @@
+/* General Body Styles */
+body {
+  font-family: "Lora", serif;
+  margin: 0;
+  padding: 0;
+  background-color: gray;
+  color: #333;
+  line-height: 1.6;
+}
+
+.container {
+  width: 80%;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+/* Header and Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(186, 198, 194);
+  padding: 1rem 10%;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  width: 80%;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #2c5e1a;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #555;
+  font-weight: 700;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #2c5e1a;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: url("https://images.pexels.com/photos/1695052/pexels-photo-1695052.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1")
+    no-repeat center center/cover;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+
+.hero-overlay {
+  background: linear-gradient(
+    to right,
+    rgba(44, 94, 26, 0.7),
+    rgba(166, 128, 81, 0.7),
+    rgba(210, 180, 140, 0.7)
+  );
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero h1 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 3.5rem;
+  max-width: 800px;
+}
+
+/* About Section */
+.about-section {
+  padding: 4rem 0;
+  background-color: #ff;
+}
+
+.about-content {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.about-image {
+  width: 50%;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.about-section h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2.5rem;
+}
+
+/* Menu Section */
+.menu-section {
+  padding: 4rem 0;
+}
+
+.menu-section h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2.5rem;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.menu-card {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+.menu-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.menu-card h3 {
+  font-family: "Montserrat", sans-serif;
+  padding: 1rem 1rem 0.5rem;
+  margin: 0;
+}
+
+.menu-card p {
+  padding: 0 1rem 1rem;
+  margin: 0;
+}
+
+/* Sustainability Section */
+.sustainability-section {
+  padding: 4rem 0;
+  background-color: #fff;
+}
+
+.sustainability-content {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.sustainability-image {
+  width: 50%;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.sustainability-section h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2.5rem;
+}
+
+/* Contact Section */
+.contact-section {
+  padding: 4rem 0;
+}
+
+.contact-section h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2.5rem;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 600px;
+  margin: 0 auto;
+  gap: 1rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: "Lora", serif;
+}
+
+.contact-form button {
+  padding: 1rem;
+  background-color: #2c5e1a;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  transition: background-color 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: #3a7d23;
+}
+
+/* Footer */
+.footer {
+  background-color: #333;
+  color: #fff;
+  padding: 2rem 0;
+}
+
+.footer .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.social-media a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 1rem;
+  transition: color 0.3s;
+}
+
+.social-media a:hover {
+  color: #2c5e1a;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    width: 100%;
+    padding: 1rem 5%;
+  }
+
+  .nav-links {
+    margin-top: 1rem;
+    gap: 1.5rem;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .about-content,
+  .sustainability-content {
+    flex-direction: column;
+  }
+
+  .about-image,
+  .sustainability-image {
+    width: 100%;
+  }
+
+  .footer .container {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}

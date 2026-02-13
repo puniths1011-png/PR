@@ -1,0 +1,155 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Customer Registration Form</title>
+  </head>
+
+  <body style="font-family: Arial; background-color: grey">
+    <div
+      style="
+        width: 380px;
+        margin: 80px auto;
+        padding: 25px;
+        background-color: bisque;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+      "
+    >
+      <h2 style="text-align: center; color: orangered">
+        Customer Registration
+      </h2>
+
+      <form>
+        <label style="font-weight: bold; color: darkgreen"> Customer ID </label
+        ><br />
+        <input
+          type="text"
+          placeholder="Enter customer ID"
+          pattern="[0-9]+"
+          inputmode="numeric"
+          oninput="this.value = this.value.replace(/[^0-9]/g, '')"
+          style="
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+            border: 1px solid green;
+            border-radius: 7px;
+          "
+        />
+        <label style="font-weight: bold; color: darkgreen"> Full Name </label
+        ><br />
+        <input
+          type="text"
+          placeholder="Enter full name"
+          style="
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+            border: 1px solid green;
+            border-radius: 7px;
+          "
+        />
+        <label style="font-weight: bold; color: blueviolet"> Email </label
+        ><br />
+        <input
+          type="email"
+          placeholder="Enter email address"
+          style="
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+            border: 1px solid green;
+            border-radius: 7px;
+          "
+        />
+        <label style="font-weight: bold; color: blueviolet"> Password </label
+        ><br />
+        <input
+          type="password"
+          placeholder="Create password"
+          style="
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+            border: 1px solid green;
+            border-radius: 7px;
+          "
+        />
+        <label style="font-weight: bold; color: blueviolet">
+          Mobile Number </label
+        ><br />
+        <input
+          type="tel"
+          placeholder="Enter mobile number"
+          pattern="[0-9]{10}"
+          inputmode="numeric"
+          style="
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+            border: 1px solid green;
+            border-radius: 7px;
+          "
+        />
+        <label style="font-weight: bold; color: darkgreen"> Address </label
+        ><br />
+        <textarea
+          placeholder="Enter address"
+          rows="3"
+          style="
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+            border: 1px solid green;
+            border-radius: 7px;
+            resize: none;
+          "
+        ></textarea>
+
+        <label style="font-weight: bold; color: darkgreen"> City </label><br />
+        <input
+          type="text"
+          placeholder="Enter city"
+          style="
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+            border: 1px solid green;
+            border-radius: 7px;
+          "
+        />
+        <label style="font-weight: bold">Gender</label><br />
+        <select
+          style="
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+            border-radius: 7px;
+            border: 1px solid green;
+          "
+        >
+          <option>Select</option>
+          <option>Male</option>
+          <option>Female</option>
+          <option>Other</option>
+        </select>
+        <button
+          type="submit"
+          style="
+            width: 100%;
+            padding: 10px;
+            margin-top: 15px;
+            background-color: green;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+          "
+        >
+          Register Customer
+        </button>
+      </form>
+    </div>
+  </body>
+</html>
